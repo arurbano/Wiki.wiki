@@ -13,9 +13,9 @@ Este método consiste en pasar información de un componente padre, en nuestro c
 
 
 Empezaremos mostrando el código inicial:
-usuario.component.html:
+>usuario.component.html:
 `<p>¡Hola {{nombre}}</p>`
-*usuario.component.ts:
+>usuario.component.ts:
 `import { Component, OnInit } from '@angular/core';`
 
 `@Component({`
