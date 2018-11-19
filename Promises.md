@@ -14,9 +14,11 @@ Usando las promesas tenemos la capacidad de realizar una acción mientras espera
 A continuación se muestra un ejemplo de utilización de las promesas para realizar una conexión con la base de datos de Firebase.
 
 Primero debemos de importar lo siguiente en nuestro app.module.ts:
+
 `import { HttpModule } from '@angular/http';`
 
 Y esto en nuestro servicio o componente:
+
 `import { Http } from '@angular/http';`
 
 El siguiente fragmento es el código en si encargado de insertar en la base de datos:
