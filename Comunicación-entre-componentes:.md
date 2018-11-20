@@ -6,7 +6,10 @@ Este caso suele usarse cuando existe dependencia entre un componente y otro, por
 
 De esta forma tendremos un componente que tendrá el otro como un input(lo explicaremos al usarlo), y con eso podremos actuar en ese otro.
 Veamos un ejemplo:
-Lo primero será importar el input en el el componente al que se le pasará el input,
+
+Lo primero será importar el input en el el componente al que se le pasará el input, esto es como cualquier otro:
+
+`import { Input } from '@angular/core';`
 
 
 ## A través de un componente padre:
