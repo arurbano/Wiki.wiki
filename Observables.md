@@ -1,5 +1,5 @@
 # Que es un observable
-Son una de las principales novedades del framework. Los observables representan también una de las mejores formas de optimizar una aplicación, aumentando su rendimiento.
+Es una de las principales novedades del framework. Los observables representan también una de las mejores formas de optimizar una aplicación, aumentando su rendimiento.
 En Angular se usan mucho, dada su utilidad y versatilidad, aunque hemos de admitir que no es una tarea sencilla de aprender inicialmente.
 Permiten una actualización automática de las fuentes de información. Es decir, en Angular somos capaces de usar un almacén de datos y, cuando se modifica ese almacén, recibir automáticamente sus cambios, sin que tengamos que programar a mano ese tránsito de la información.
 
