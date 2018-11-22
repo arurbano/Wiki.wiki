@@ -154,3 +154,7 @@ Así si creamos una función en cualquiera de estos componentes que cambie el va
 
 `newMessage () { este .data.changeMessage ( "Hello from Sibling" )   }
     `
+
+
+
+> Rafael Urbano Estepa
