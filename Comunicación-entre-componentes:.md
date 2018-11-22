@@ -152,7 +152,7 @@ Luego nos suscribimos al currentMessage observable y establecemos su valor igual
 
 Así si creamos una función en cualquiera de estos componentes que cambie el valor del mensaje. cuando se ejecute esta función, los nuevos datos se transmitirán automáticamente a todos los demás componentes.
 
-`newMessage () { este .data.changeMessage ( "Hello from Sibling" )   }
+`newMessage () { este .data.changeMessage ( "Hola desde un componente hermano" )   }
     `
 
 
